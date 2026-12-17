@@ -1,5 +1,3 @@
-import java.util.Queue;
-
 /**
  * Question 1, part a.
  */
@@ -13,11 +11,11 @@ public class Q01b {
       if (current.getId() == id) {
         count += current.getCount();
       } else {
-        tempQueue.add(current);
+        tempQueue.insert(current);
       }
     }
     while (!tempQueue.isEmpty()) {
-      q.add(tempQueue.remove());
+      q.insert(tempQueue.remove());
     }
     return count;
   }
@@ -30,7 +28,7 @@ public class Q01b {
       Order current = q1.head();
       int id = current.getId();
       int count = remove_orders_get_count(q1, id);
-      result.add(new Order(id, count));
+      result.insert(new Order(id, count));
     }
     return result;
 
@@ -49,21 +47,21 @@ public class Q01b {
     while (!oneQueue.isEmpty()) {
       Order current = oneQueue.remove();
       if (current.getCount() >= 10) {
-        preferred.add(current.getId());
+        preferred.insert(current.getId());
       } else {
-        nonPreferred.add(current.getId());
+        nonPreferred.insert(current.getId());
       }
-      tempQueue.add(current);
+      tempQueue.insert(current);
     }
 
     while (!preferred.isEmpty()) {
-      result.add(preferred.remove());
+      result.insert(preferred.remove());
     }
     while (!nonPreferred.isEmpty()) {
-      result.add(nonPreferred.remove());
+      result.insert(nonPreferred.remove());
     }
     while (!tempQueue.isEmpty()) {
-      q1.add(tempQueue.remove());
+      q1.insert(tempQueue.remove());
     }
     return result;
   }

@@ -8,4 +8,6 @@
   <suppress checks="MissingJavadocType"/>
   <!-- Members do not need an underscore prefix. -->
   <suppress checks="MemberName"/>
+  <!-- The exam specifies the method name remove_orders_get_count. -->
+  <suppress checks="MethodName" files="Q01[ab]\.java"/>
 </suppressions>

@@ -5,8 +5,8 @@ import org.junit.Test;
 public class QTester {
 
   public static void main(String[] args) {
-    
-    org.junit.runner.Result result = org.junit.runner.JUnitCore.runClasses(Q02b1Tester.class);
+
+    org.junit.runner.Result result = org.junit.runner.JUnitCore.runClasses(Q01aTester.class);
     for (org.junit.runner.notification.Failure f : result.getFailures()) {
       System.out.println(f);
     }
@@ -14,10 +14,10 @@ public class QTester {
     int totalTests = result.getRunCount();
     System.out.println("Comment :=>> Passed: " + passedTests + "/" + totalTests);
     int calculatedGrade = (int) Math.round(((double) passedTests / totalTests) * 100);
-            
+
     System.out.println("Comment :=>> Total Score:" + calculatedGrade + "%");
-    System.out.println("Grade :=>> "+calculatedGrade);
-    
+    System.out.println("Grade :=>> " + calculatedGrade);
+
   }
 
 }
